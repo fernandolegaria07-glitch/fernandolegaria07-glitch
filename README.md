@@ -9,10 +9,10 @@
 <h3>Connect with me:</h3>
 
 <p align="left">
-  <a href="https://facebook.com/TU_USUARIO" target="_blank">
+  <a href="https://www.facebook.com/fernando.legaria?locale=es_LA" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
-  <a href="https://instagram.com/TU_USUARIO" target="_blank">
+  <a href="https://www.instagram.com/itsfernando_777/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </p>
