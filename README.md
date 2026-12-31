@@ -1,5 +1,7 @@
-<h1 align="center">Hola, Soy Tu Nombre 👩‍💻</h1>
-<h3 align="center">Tu Título o Descripción</h3>
+<h1 align="center">Hi, I'am Fernando Legaria</h1>
+<h3 align="center">I'm currently studying Data Science at ESCOM.
+I'm learning about AI Engineering and AI development.
+I'm always eager to learn and to support others.</h3>
 
 ### Connect with me:
 <p align="left">
