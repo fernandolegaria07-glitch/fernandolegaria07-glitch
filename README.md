@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Fernando Legaria</h1>
 
-<p align="right">
+<p align="left">
   I'm currently studying Data Science at ESCOM.<br>
   I'm learning about AI Engineering and AI development.<br>
   I'm always eager to learn and to support others.
